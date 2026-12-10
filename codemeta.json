@@ -7,7 +7,7 @@
   "codeRepository": "https://github.com/Anas-Elhounsri/crystal-structure-db",
   "readme": "https://github.com/Anas-Elhounsri/crystal-structure-db/blob/main/README.md",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "Python"
@@ -23,6 +23,6 @@
       }
     }
   ],
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-10",
   "downloadUrl": "https://github.com/Anas-Elhounsri/crystal-structure-db/archive/v1.5.0.tar.gz"
 }
